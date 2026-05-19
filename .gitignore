@@ -1,0 +1,29 @@
+# .gitignore
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Data (敏感数据不入库)
+data/cache/
+data/raw/
+*.csv
+*.xlsx
+
+# Env
+.env
+.env.local
+
+# Build
+dist/
+build/
